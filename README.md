@@ -1,6 +1,7 @@
 # Muhammad Hilal
 
-Computer Science Graduate | Aspiring Researcher in Computer Networks & Wireless Communications
+Computer Science Graduate | Aspiring Network and security Engineer
+
 
 ---
 
