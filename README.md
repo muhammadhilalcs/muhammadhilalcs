@@ -7,11 +7,11 @@ Computer Science Graduate | Aspiring Network and security Engineer
 
 ## About Me
 
-I am a Computer Science graduate from The University of Agriculture Peshawar, Pakistan, with a strong interest in computer networks, wireless communications, and next-generation wireless technologies.
+I am a Computer Science graduate from The University of Agriculture Peshawar, Pakistan, with a strong interest in computer networking, network infrastructure, and cybersecurity.
 
-My undergraduate research focused on the simulation-based performance evaluation of upgrading campus wireless connectivity from Wi-Fi 4 to Wi-Fi 7 using NS-3.
+I have knowledge of routing and switching, VLANs, subnetting, TCP/IP, and network troubleshooting, along with practical experience using Cisco Packet Tracer and networking technologies.
 
-I am passionate about research in wireless networking, network optimization, and intelligent communication systems.
+I am passionate about building reliable and secure networks and continuously developing my skills in network engineering, network security, and enterprise networking.
 
 ---
 
