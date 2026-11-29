@@ -17,13 +17,9 @@ I am passionate about research in wireless networking, network optimization, and
 ## Research Interests
 
 - Computer Networks
-- Wireless Networks
-- Wi-Fi 7
 - Network Simulation
 - Network Performance
-- Software-Defined Networking (SDN)
 - Network Security
-- Internet of Things (IoT)
 
 ---
 
@@ -36,6 +32,8 @@ Programming:
 Networking:
 - TCP/IP
 - Routing & Switching
+- Network Troubleshooting
+- Network security
 - Wireless Networking
 
 Tools:
@@ -50,10 +48,10 @@ Operating Systems:
 
 ## Current Focus
 
-- Master by Research Applications
-- Wireless Network Simulation
-- Wi-Fi 7 Research
+- To be a professional Network Engineer
 - Network Performance Evaluation
+- Network Security
+- Network engineering
 
 ---
 
@@ -63,7 +61,7 @@ Operating Systems:
 
 The University of Agriculture Peshawar
 
-Expected Graduation: August 2026
+Graduation: August 2026
 
 ---
 
